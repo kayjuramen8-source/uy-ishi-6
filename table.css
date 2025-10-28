@@ -1,0 +1,29 @@
+table,tr,th,td{
+    border: 3px solid red;
+    border-collapse: collapse;
+    text-align: center;
+}
+table{
+    width: 350px;
+    text-align: center;
+    margin: 0 auto;
+}
+.td1{
+    background-color: antiquewhite;
+    color: red;
+}
+.td2{
+    background-color: aqua;
+    color: blue;
+}
+caption{
+    color: rebeccapurple;
+}
+.td3{
+    background-color: aquamarine;
+    color: black;
+}
+.td4{
+    background-color: aqua;
+    color: blueviolet;
+}
